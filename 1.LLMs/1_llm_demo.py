@@ -1,4 +1,4 @@
-# This is traditional method and almost all llms models have been depreciated now.
+# This is traditional method and almost all llms models have been deprecated now.
 
 from langchain_openai import OpenAI
 from dotenv import load_dotenv
